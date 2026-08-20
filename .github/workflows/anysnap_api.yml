@@ -18,11 +18,9 @@ jobs:
         run: |
           pip install fastapi uvicorn pyngrok llama-cpp-python
 
-      - name: Download Qwen GGUF Model
+      - name: Download Qwen 4.43GB GGUF Model
         run: |
-          # YAHAN NICHE WALI LINE MEIN "LINK_YAHAN_PASTE_KAREIN" KO HATAKAR APNA ASLI LINK DAALEIN 👇
-          wget -O qwen.gguf "LINK_YAHAN_PASTE_KAREIN"
-          
+          wget -O qwen.gguf "https://huggingface.co/ChrisColeTech/qwen-image-edit-uncensored-GGUF/resolve/main/qwen-image-edit-uncensored-q4_0.gguf?download=true"
           echo "Model Downloaded!"
           ls -lh
 
