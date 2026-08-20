@@ -20,7 +20,9 @@ jobs:
 
       - name: Download Qwen GGUF Model
         run: |
-          wget -O qwen.gguf "https://huggingface.co/ChrisColeTech/qwen-image-edit-uncensored-GGUF/resolve/main/qwen-image-edit-uncensored-Q4_K_M.gguf?download=true"
+          # YAHAN NICHE WALI LINE MEIN "LINK_YAHAN_PASTE_KAREIN" KO HATAKAR APNA ASLI LINK DAALEIN 👇
+          wget -O qwen.gguf "LINK_YAHAN_PASTE_KAREIN"
+          
           echo "Model Downloaded!"
           ls -lh
 
