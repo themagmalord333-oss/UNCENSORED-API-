@@ -1,6 +1,6 @@
 name: Anysnap Backend API
 on:
-  workflow_dispatch: # Button se start karne ke liye
+  workflow_dispatch:
 
 jobs:
   start-server:
@@ -20,7 +20,7 @@ jobs:
 
       - name: Download Qwen GGUF Model
         run: |
-          wget -O qwen.gguf "https://huggingface.co/ChrisColeTech/qwen-image-edit-uncensored-GGUF/resolve/main/qwen-image-edit-uncensored-q4_k_m.gguf?download=true"
+          wget -O qwen.gguf "https://huggingface.co/ChrisColeTech/qwen-image-edit-uncensored-GGUF/resolve/main/qwen-image-edit-uncensored-Q4_K_M.gguf?download=true"
           echo "Model Downloaded!"
           ls -lh
 
